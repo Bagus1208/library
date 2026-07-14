@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Library</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Library</h1>
+      <button id="openAddBookModal">Add new book</button>
+    </header>
+    <main id="main">
+      <dialog id="addBookModal">
+        <h2>Add New Book</h2>
+        <hr />
+        <form id="addBookForm" method="dialog">
+          <div class="input">
+            <label for="title">Title:</label>
+            <input type="text" id="title" name="book-title" required />
+          </div>
+
+          <div class="input">
+            <label for="author">Author:</label>
+            <input type="text" id="author" name="book-author" required />
+          </div>
+
+          <div class="input">
+            <label for="pages">Pages:</label>
+            <input type="number" id="pages" name="book-pages" required />
+          </div>
+
+          <div class="input-radio">
+            <p>Status</p>
+
+            <label for="read">
+              <input type="radio" id="read" name="status" value="read" />
+              Read
+            </label>
+
+            <label for="unread">
+              <input type="radio" id="unread" name="status" value="unread" checked/>
+              Unread
+            </label>
+          </div>
+
+          <div class="input">
+            <button value="confirm" id="addBookSubmit" type="submit">
+              Add
+            </button>
+            <button value="cancel" id="cancel" type="button">Cancel</button>
+          </div>
+        </form>
+      </dialog>
+
+      <h2>List of books</h2>
+      <div class="list-book-wrapper">
+        <!-- <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Status: Read</p>
+          </div>
+
+          <div class="action">
+            <button>Remove</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Is read?: yes</p>
+          </div>
+
+          <div class="action">
+            <button>Remove</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Is read?: yes</p>
+          </div>
+
+          <div class="action">
+            <button>Remove</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Is read?: yes</p>
+          </div>
+
+          <div class="action">
+            <button>Remove</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Is read?: yes</p>
+          </div>
+
+          <div class="action">
+            <button>Remove</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <h3>Harry Potter</h3>
+          <div class="book-info">
+            <p>Author: J. K. Rowling</p>
+            <p>Page: 1000 page</p>
+            <p>Status: <span class="status">Read</span></p>
+          </div>
+
+          <div class="action">
+            <button id="changeStatus">Change to unread</button>
+            <button id="remove">Remove</button>
+          </div>
+        </div> -->
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
